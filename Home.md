@@ -33,7 +33,7 @@ Al recorrer la historia, aunque el argumento se divide en dos ramas, por así de
 
 También se incluyen dos aspectos adicionales, uno es un minijuego consistente en rellenar una quiniela, simplificado todo lo posible para que se parezca lo menos posible a una real aún manteniendo la idea, y un móvil, el cual dependiendo del camino que tome el jugador, sirve para asentar más todavía la idea de las apuestas con una aplicación de estadísticas, o para profundizar en sus relaciones, conociendo mejor, en concreto, a su mejor amiga/interés romántico (ambiguo).
 
-Duración en torno a 30 - 40 minutos máximo para que se pueda integrar a una charla educativa como ejercicio de refuerzo. La edad objetivo es gente por lo general jóven, entre 16 y 22 años.Esto se debe a una serie de motivos: el tema a tratar, las apuestas, ya que no queremos meter la idea de participar en este tipo de actividades a menores de edad, y el lenguaje e hilo argumental, ya que se basa en ser jóven, quedar con los amigos y no tener tantas responsabilidades.
+Duración en torno a 30 - 40 minutos máximo para que se pueda integrar a una charla educativa como ejercicio de refuerzo. La edad objetivo es gente por lo general jóven, entre 16 y 22 años. Esto se debe a una serie de motivos: el tema a tratar, las apuestas, ya que no queremos meter la idea de participar en este tipo de actividades a menores de edad, y el lenguaje e hilo argumental, ya que se basa en ser jóven, quedar con los amigos y no tener tantas responsabilidades.
 
 ##  Recursos
 Personajes:
