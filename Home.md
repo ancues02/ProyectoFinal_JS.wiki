@@ -2,8 +2,9 @@ Punto de encuentro
 Documento de diseño de videojuego
 Desarrollado por:
 Pablo Rodríguez-Bobada García-Muñoz prodra02@ucm.es
-	Andrés de la Cuesta López ancues02@ucm.es
-	Daniel González Cerdeiras daniel20@ucm.es
+Andrés de la Cuesta López ancues02@ucm.es
+Daniel González Cerdeiras daniel20@ucm.es
+
 Resumen
 Géneros: Aventura gráfica
 Modos: Un jugador
