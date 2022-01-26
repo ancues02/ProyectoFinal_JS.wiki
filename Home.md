@@ -37,6 +37,32 @@ También se incluyen dos aspectos adicionales, uno es un minijuego consistente e
 Duración en torno a 30 - 40 minutos máximo para que se pueda integrar a una charla educativa como ejercicio de refuerzo. La edad objetivo es gente por lo general jóven, entre 18 y 22 años.Esto se debe a una serie de motivos: el tema a tratar, las apuestas, ya que no queremos meter la idea de participar en este tipo de actividades a menores de edad, y el lenguaje e hilo argumental, ya que se basa en ser jóven, quedar con los amigos y no tener tantas responsabilidades.
 
 ##  Recursos
-Los recursos visuales son fotos y recortes de escenarios y personas reales adaptados a las necesidades que hemos tenido a la hora de presentar la historia. El argumento y pequeños detalles narrativos se modificaron siguiendo el consejo de Madrid Salud, para mejor concienciar de los problemas a tratar presentando la menor cantidad de posibles problemas distintos. Por ejemplo, no representar el consumo de alcohol para no incitarlo, etc.
+Personajes:
+
+https://www.freepik.es/fotos/personas
+
+Logo de la quiniela:
+
+www.freepik.com/vectors/logo
+
+Escenarios:
+
+https://www.minube.com/rincon/rua-de-san-francisco-a77262
+
+https://www.turismo.gal/recurso/-/detalle/261366206/centro-de-interpretacion-da-muralla-de-lugo?langId=es_ES&tp=62&ctre=167
+
+https://vegasexperience.com/downtown-insider/best-sportsbooks-downtown-las-vegas/
+
+https://www.flickr.com/photos/patescar/4958018867
+
+Móvil:
+
+https://fotomuralesvinilo.com/buscar-fotomural/272105753-smartphone-png-can-be-used-to-identify-your-needs
+
+Escudos de equipos:
+
+https://resultados.as.com
 
 ## Vídeo
+
+
