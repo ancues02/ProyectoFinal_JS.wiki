@@ -62,6 +62,6 @@ Escudos de equipos:
 
 https://resultados.as.com
 
-## Vídeo
+## Gameplay, GDD y presentación
 
-https://drive.google.com/file/d/1bZ8sI1twZ-JB2mGfVwqk2iGke6VbCTxZ/view?usp=sharing
+https://drive.google.com/drive/folders/1rbIZHyN1t2XxkAYWfzla4T6CqTNZBPNV?usp=sharing
